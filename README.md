@@ -1,1 +1,1 @@
-# Fear-to-strength
+https://fear-to-strength-path.lovable.app/# Fear-to-strength
